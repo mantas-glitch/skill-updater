@@ -1,0 +1,23 @@
+{
+  "name": "skill-updater",
+  "version": "1.0.0",
+  "description": "Batch update and health check for OpenClaw skills",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "skill-updater": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js check"
+  },
+  "keywords": ["openclaw", "skills", "update", "clawhub"],
+  "author": "Gilfoyle",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "semver": "^7.5.4",
+    "node-fetch": "^3.3.2"
+  }
+}
